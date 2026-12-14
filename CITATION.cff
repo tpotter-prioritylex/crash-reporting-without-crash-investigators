@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it as below."
+type: dataset
+title: "Crash Reporting Without Crash Investigators: Evidence for an Independent AI Agent Incident Investigation Body"
+authors:
+  - family-names: Potter
+    given-names: Thomas
+date-released: 2026-12-14
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/tpotter-prioritylex/crash-reporting-without-crash-investigators"
+abstract: >-
+  Research findings, data and sources on autonomous AI agent incidents that reached
+  third parties in 2025 and 2026, the incident-reporting laws that apply to them, and
+  the design lessons available from aviation accident investigation and
+  pharmacovigilance. Current as of December 4, 2026.
+keywords:
+  - AI safety
+  - AI incident reporting
+  - AI agents
+  - accident investigation
+  - pharmacovigilance
+  - AI governance

@@ -1,0 +1,134 @@
+doi,url,cited_in_public_findings,research_decision,reason,provenance
+10.1001/archinternmed.2011.618,https://doi.org/10.1001/archinternmed.2011.618,no,excluded,scite metadata returned an unrelated abstract; could not confirm content,other:model_memory
+10.1001/jamanetworkopen.2021.4622,https://doi.org/10.1001/jamanetworkopen.2021.4622,yes,cited,Coined algorithmovigilance,user_supplied
+10.1001/jamanetworkopen.2023.50495,https://doi.org/10.1001/jamanetworkopen.2023.50495,no,excluded,Off-topic check_claim matches,scite_mcp
+10.1002/acm2.13420,https://doi.org/10.1002/acm2.13420,yes,cited,HFACS radiation oncology study,scite_mcp
+10.1002/brb3.2555,https://doi.org/10.1002/brb3.2555,yes,cited,cited in section text or reference list; verified by scite verify_papers,web_search
+10.1002/cnr2.70028,https://doi.org/10.1002/cnr2.70028,no,excluded,Off-topic check_claim matches,scite_mcp
+10.1002/cpt.320,https://doi.org/10.1002/cpt.320,yes,cited,Sentinel overview; verified,other:model_memory
+10.1002/pds.3395,https://doi.org/10.1002/pds.3395,yes,cited,Label changes and spontaneous reports; verified,other:model_memory
+10.1002/pds.668,https://doi.org/10.1002/pds.668,yes,cited,cited in findings,other:model_memory
+10.1002/pds.677,https://doi.org/10.1002/pds.677,yes,cited,cited in findings,user_supplied
+10.1007/s00146-021-01246-5,https://doi.org/10.1007/s00146-021-01246-5,yes,excluded,Excluded from claims (listed as lead),scite_mcp
+10.1007/s002280050466,https://doi.org/10.1007/s002280050466,yes,cited,cited in findings,other:model_memory
+10.1007/s00508-020-01750-6,https://doi.org/10.1007/s00508-020-01750-6,yes,cited,Naranjo band wording; verified,scite_mcp
+10.1007/s10916-026-02382-5,https://doi.org/10.1007/s10916-026-02382-5,no,excluded,Not read; general governance protocol,scite_mcp
+10.1007/s11095-026-04121-4,https://doi.org/10.1007/s11095-026-04121-4,yes,cited,LLM causality assessment 2026; verified,scite_mcp
+10.1007/s40264-013-0131-x,https://doi.org/10.1007/s40264-013-0131-x,yes,cited,"vigiGrade analog; verified, not read",other:model_memory
+10.1007/s40264-014-0150-2,https://doi.org/10.1007/s40264-014-0150-2,yes,cited,Weber effect in FAERS; verified,other:model_memory
+10.1007/s40264-023-01302-7,https://doi.org/10.1007/s40264-023-01302-7,yes,cited,Under-reporting determinants update; verified,user_supplied
+10.1007/s40264-024-01423-7,https://doi.org/10.1007/s40264-024-01423-7,yes,cited,cited in findings,other:model_memory
+10.1016/j.jairtraman.2024.102641,https://doi.org/10.1016/j.jairtraman.2024.102641,yes,cited,Barnett fatality-risk figures; verified by scite; figures taken from MIT News,web_search
+10.1016/j.retrec.2012.12.001,https://doi.org/10.1016/j.retrec.2012.12.001,yes,excluded,"Oster and Zorn; verified but paywalled, not read",other:model_memory
+10.1038/clpt.1981.154,https://doi.org/10.1038/clpt.1981.154,yes,cited,Naranjo scale origin; verified,user_supplied
+10.1038/s41586-024-08025-4,https://doi.org/10.1038/s41586-024-08025-4,yes,cited,cited in findings,other:model_memory
+10.1038/s41746-024-01237-y,https://doi.org/10.1038/s41746-024-01237-y,yes,cited,"npj Digit Med 7, Oct 2, 2024",user_supplied
+10.1038/s42256-021-00370-7,https://doi.org/10.1038/s42256-021-00370-7,no,excluded,"Falco et al., independent audits; verified but not read and not needed for this section",other:model_memory
+10.1056/nejmnejmhpr011493,https://doi.org/10.1056/nejmnejmhpr011493,no,cited,Classic reporting design paper,other:model_memory
+10.1073/pnas.1618211113,https://doi.org/10.1073/pnas.1618211113,yes,cited,"Prior NTSB-for-algorithms proposal; verified by scite; full text read",user_supplied
+10.1080/00031305.1999.10474456,https://doi.org/10.1080/00031305.1999.10474456,yes,cited,cited in findings,other:model_memory
+10.1080/01402390.2014.977382,https://doi.org/10.1080/01402390.2014.977382,yes,cited,"Verified by scite; key thesis passage not read in full text, so cited only for the general",other:model_memory
+10.1093/ijlit/eaaf019,https://doi.org/10.1093/ijlit/eaaf019,yes,cited,Aviation-to-AI analysis with analogy limits; verified; publisher page read (partial),scite_mcp
+10.1093/jamiaopen/ooaf136,https://doi.org/10.1093/jamiaopen/ooaf136,yes,cited,"JAMIA Open 8(5), Sep 2, 2025",scite_mcp
+10.1097/pts.0000000000000785,https://doi.org/10.1097/pts.0000000000000785,no,cited,cited in section text or reference list; verified by scite verify_papers,web_search
+10.1097/pts.0000000000000934,https://doi.org/10.1097/pts.0000000000000934,yes,cited,"Pediatric reliability, Krippendorff alpha; abstract only",scite_mcp
+10.1097/pts.0000000000001151,https://doi.org/10.1097/pts.0000000000001151,yes,cited,check_claim stating passage,scite_mcp
+10.1097/pts.0000000000001213,https://doi.org/10.1097/pts.0000000000001213,yes,cited,Five-rater kappa; verified,scite_mcp
+10.1101/2025.06.05.25329034,https://doi.org/10.1101/2025.06.05.25329034,no,excluded,cited in findings,web_search
+10.1111/1468-0009.12166,https://doi.org/10.1111/1468-0009.12166,yes,cited,verified (contrasting evidence flagged),user_supplied
+10.1111/j.1759-8893.2011.00037.x,https://doi.org/10.1111/j.1759-8893.2011.00037.x,no,cited,cited in section text or reference list; verified by scite verify_papers,web_search
+10.1111/jnu.12026,https://doi.org/10.1111/jnu.12026,no,cited,cited in section text or reference list; verified by scite verify_papers,web_search
+10.1111/jocn.14765,https://doi.org/10.1111/jocn.14765,yes,cited,"J Clin Nurs 28(9-10), 2019",scite_mcp
+10.1111/rego.12046,https://doi.org/10.1111/rego.12046,yes,cited,"Regul Gov 8(4), online 2013",scite_mcp
+10.1136/bmj.320.7237.759,https://doi.org/10.1136/bmj.320.7237.759,yes,cited,"ASRS immunity, near-miss lessons; full text read",user_supplied
+10.1136/bmjoq-2022-002237,https://doi.org/10.1136/bmjoq-2022-002237,yes,cited,Just culture implementation review,scite_mcp
+10.1136/bmjoq-2023-002419,https://doi.org/10.1136/bmjoq-2023-002419,yes,cited,Contrasting statement on culture and reporting,scite_mcp
+10.1136/bmjqs-2015-004405,https://doi.org/10.1136/bmjqs-2015-004405,yes,cited,Expert reasons reporting underdelivers,other:model_memory
+10.1136/bmjqs-2015-004732,https://doi.org/10.1136/bmjqs-2015-004732,yes,cited,"BMJ Qual Saf 25(2), online 2015, issue 2016",user_supplied
+10.1136/qshc.2007.024166,https://doi.org/10.1136/qshc.2007.024166,no,cited,cited in findings,scite_mcp
+10.1136/qshc.2008.027532,https://doi.org/10.1136/qshc.2008.027532,no,cited,Reporting design affects volume,scite_mcp
+10.1136/qshc.2009.037739,https://doi.org/10.1136/qshc.2009.037739,no,cited,Named in brief; abstract not read,user_supplied
+10.1145/3630106.3658948,https://doi.org/10.1145/3630106.3658948,yes,cited,user_supplied; scite_mcp; Crossref,user_supplied
+10.1177/1356262215574203,https://doi.org/10.1177/1356262215574203,no,cited,check_claim stating passage,scite_mcp
+10.1177/154193129904300102,https://doi.org/10.1177/154193129904300102,no,excluded,Use ASRS data; do not evaluate ASRS,scite_mcp
+10.1177/21695067231198084,https://doi.org/10.1177/21695067231198084,no,excluded,"Off point (trust loss cases), content restricted",scite_mcp
+10.1186/s12916-016-0553-2,https://doi.org/10.1186/s12916-016-0553-2,yes,cited,cited in findings,other:model_memory
+10.1371/journal.pone.0172830,https://doi.org/10.1371/journal.pone.0172830,yes,cited,WHO-UMC inter-rater kappa; verified,web_search
+10.1609/aaai.v35i17.17817,https://doi.org/10.1609/aaai.v35i17.17817,yes,cited,cited in findings,user_supplied
+10.1609/aaai.v39i28.35163,https://doi.org/10.1609/aaai.v39i28.35163,yes,cited,cited in findings,scite_mcp
+10.1609/aaai.v40i44.41139,https://doi.org/10.1609/aaai.v40i44.41139,yes,cited,"AAAI 40(44):38016-38029, Mar 2026",scite_mcp
+10.1609/aies.v8i1.36596,https://doi.org/10.1609/aies.v8i1.36596,yes,cited,"AIES 8(1):865-878, Oct 15, 2025",scite_mcp
+10.1609/aies.v8i2.36607,https://doi.org/10.1609/aies.v8i2.36607,yes,cited,"Gailmard, Spence, Lawrence & Ho",user_supplied
+10.1787/c323ac71-en,https://doi.org/10.1787/c323ac71-en,no,excluded,cited in findings,scite_mcp
+10.1787/d1a8d965-en,https://doi.org/10.1787/d1a8d965-en,yes,cited,"OECD AI Papers, May 6, 2024",scite_mcp
+10.1787/f326d4ac-en,https://doi.org/10.1787/f326d4ac-en,yes,cited,"OECD AI Papers, Feb 28, 2025",user_supplied
+10.21203/rs.3.rs-10539383/v1,https://doi.org/10.21203/rs.3.rs-10539383/v1,no,cited,Quote on disproportionality not causality; preprint,scite_mcp
+10.21203/rs.3.rs-11377499/v1,https://doi.org/10.21203/rs.3.rs-11377499/v1,yes,cited,"Research Square, Oct 18, 2026",scite_mcp
+10.21203/rs.3.rs-4844649/v1,https://doi.org/10.21203/rs.3.rs-4844649/v1,no,excluded,Not needed for this section's claims,scite_mcp
+10.2139/ssrn.5720562,https://doi.org/10.2139/ssrn.5720562,no,excluded,cited in findings,scite_mcp
+10.2139/ssrn.7310079,https://doi.org/10.2139/ssrn.7310079,yes,cited,Cited in synthesis as novelty overlap (privilege-protected incident channel); abstract only,scite_mcp
+10.21608/ejhc.2020.255687,https://doi.org/10.21608/ejhc.2020.255687,yes,cited,cited in findings,scite_mcp
+10.2165/00002018-200225060-00001,https://doi.org/10.2165/00002018-200225060-00001,yes,cited,cited in findings,other:model_memory
+10.2165/00002018-200629050-00003,https://doi.org/10.2165/00002018-200629050-00003,yes,cited,"verified (contrasting flagged, misclassified)",other:model_memory
+10.2165/00002018-200730100-00007,https://doi.org/10.2165/00002018-200730100-00007,yes,cited,cited in findings,other:model_memory
+10.2165/00002018-200831010-00003,https://doi.org/10.2165/00002018-200831010-00003,no,cited,cited in section text or reference list; verified by scite verify_papers,web_search
+10.2307/2686096,https://doi.org/10.2307/2686096,no,excluded,"Resolves to the ""Discussion"" companion piece, not DuMouchel's article",scite_mcp
+10.2514/6.2021-1981,https://doi.org/10.2514/6.2021-1981,no,excluded,Use ASRS data; do not evaluate ASRS,scite_mcp
+10.25172/jalc.46.1.5,https://doi.org/10.25172/jalc.46.1.5,yes,cited,Only located study of ASRS immunity; text blocked,scite_mcp
+10.30604/jika.v7i4.1287,https://doi.org/10.30604/jika.v7i4.1287,no,excluded,Off-topic check_claim matches,scite_mcp
+10.3233/shti250358,https://doi.org/10.3233/shti250358,no,excluded,"Stud Health Technol Inform 2025, 2026",scite_mcp
+10.3233/shti260279,https://doi.org/10.3233/shti260279,no,excluded,"Stud Health Technol Inform 2025, 2026",scite_mcp
+10.3389/fendo.2026.1957734,https://doi.org/10.3389/fendo.2026.1957734,no,excluded,cited in findings,scite_mcp
+10.3389/frhs.2025.1581516,https://doi.org/10.3389/frhs.2025.1581516,no,excluded,"Narrative perspective, abstract not read",scite_mcp
+10.3390/bioengineering13070789,https://doi.org/10.3390/bioengineering13070789,yes,cited,Threshold definitions; full text excerpt via scite,scite_mcp
+10.3390/systems14111495,https://doi.org/10.3390/systems14111495,yes,cited,"Systems 14(11):1495, Nov 19, 2026",scite_mcp
+10.3399/bjgp15x684853,https://doi.org/10.3399/bjgp15x684853,yes,cited,verified (contrasting flagged),scite_mcp
+10.36418/jrssem.v1i8.67,https://doi.org/10.36418/jrssem.v1i8.67,no,excluded,Off-topic check_claim matches,scite_mcp
+10.4103/0253-7613.125192,https://doi.org/10.4103/0253-7613.125192,yes,cited,WHO-UMC vs Naranjo agreement; verified (one contrasting citation notes higher disagreement,scite_mcp
+10.4103/0970-2113.80343,https://doi.org/10.4103/0970-2113.80343,yes,cited,Naranjo question text; verified,web_search
+10.4103/jfmpc.jfmpc_831_21,https://doi.org/10.4103/jfmpc.jfmpc_831_21,yes,cited,WHO-UMC vs Naranjo agreement; verified,scite_mcp
+10.4172/2329-6887.1000135,https://doi.org/10.4172/2329-6887.1000135,no,excluded,Excluded as citation; used only to confirm Hazell & Shakir figure,scite_mcp
+10.4178/epih.e2023054,https://doi.org/10.4178/epih.e2023054,yes,cited,Severity-dependent reporting; verified,scite_mcp
+10.48550/arxiv.2311.04378,https://doi.org/10.48550/arxiv.2311.04378,yes,cited,Watermark impossibility; verified,other:model_memory
+10.48550/arxiv.2312.06942,https://doi.org/10.48550/arxiv.2312.06942,no,cited,"Greenblatt et al., AI Control",user_supplied
+10.48550/arxiv.2401.13138,https://doi.org/10.48550/arxiv.2401.13138,no,excluded,arXiv version of FAccT paper 10.1145/3630106.3658948,scite_mcp
+10.48550/arxiv.2406.12137,https://doi.org/10.48550/arxiv.2406.12137,yes,cited,arXiv 2024; NeurIPS RegML workshop,user_supplied
+10.48550/arxiv.2409.16425,https://doi.org/10.48550/arxiv.2409.16425,no,excluded,cited in findings,scite_mcp
+10.48550/arxiv.2412.04984,https://doi.org/10.48550/arxiv.2412.04984,no,cited,verified (contrasting flagged),user_supplied
+10.48550/arxiv.2412.14093,https://doi.org/10.48550/arxiv.2412.14093,no,cited,"Greenblatt et al., alignment faking",user_supplied
+10.48550/arxiv.2501.10114,https://doi.org/10.48550/arxiv.2501.10114,yes,cited,"Chan et al., Infrastructure",user_supplied
+10.48550/arxiv.2503.16861,https://doi.org/10.48550/arxiv.2503.16861,yes,cited,Third-party flaw disclosure; content from memory only,other:model_memory
+10.48550/arxiv.2503.19887,https://doi.org/10.48550/arxiv.2503.19887,yes,cited,Existence verified; authors not confirmed; content search-result text only,web_search
+10.48550/arxiv.2505.23836,https://doi.org/10.48550/arxiv.2505.23836,yes,cited,user_supplied; scite_mcp; arXiv,user_supplied
+10.48550/arxiv.2507.01786,https://doi.org/10.48550/arxiv.2507.01786,no,cited,Probing evaluation awareness,scite_mcp
+10.48550/arxiv.2508.14231,https://doi.org/10.48550/arxiv.2508.14231,yes,cited,"Ezell et al., evidence retention for agent incidents; verified; read",web_search
+10.48550/arxiv.2509.10540,https://doi.org/10.48550/arxiv.2509.10540,yes,cited,Existence verified via scite; paper text not read; author names in reference not checked,web_search
+10.48550/arxiv.2509.15541,https://doi.org/10.48550/arxiv.2509.15541,yes,cited,"Abstract read; scite verify_papers verified, no notices",scite_mcp
+10.48550/arxiv.2510.20487,https://doi.org/10.48550/arxiv.2510.20487,yes,cited,arXiv 2025; ICLR 2026 PDF link,scite_mcp
+10.48550/arxiv.2511.05914,https://doi.org/10.48550/arxiv.2511.05914,yes,cited,cited in findings,scite_mcp
+10.48550/arxiv.2602.21012,https://doi.org/10.48550/arxiv.2602.21012,yes,cited,International AI Safety Report 2026,scite_mcp
+10.48550/arxiv.2603.03824,https://doi.org/10.48550/arxiv.2603.03824,no,excluded,Other evaluation-awareness preprints,scite_mcp
+10.48550/arxiv.2604.19914,https://doi.org/10.48550/arxiv.2604.19914,yes,cited,cited in findings,scite_mcp
+10.48550/arxiv.2604.23183,https://doi.org/10.48550/arxiv.2604.23183,yes,cited,SB 53 escalation under-detection,scite_mcp
+10.48550/arxiv.2605.05835,https://doi.org/10.48550/arxiv.2605.05835,yes,cited,cited in findings,scite_mcp
+10.48550/arxiv.2606.12429,https://doi.org/10.48550/arxiv.2606.12429,yes,cited,Full text extracted from Meta's PDF; scite verified,web_search
+10.48550/arxiv.2606.31567,https://doi.org/10.48550/arxiv.2606.31567,yes,cited,Flaw reporting fragmentation,scite_mcp
+10.48550/arxiv.2607.05163,https://doi.org/10.48550/arxiv.2607.05163,yes,cited,Open problems in incident governance,scite_mcp
+10.48550/arxiv.2607.11999,https://doi.org/10.48550/arxiv.2607.11999,yes,cited,Full text read via arXiv PDF,web_search
+10.48550/arxiv.2608.03520,https://doi.org/10.48550/arxiv.2608.03520,yes,cited,"Dehghantanha and Homayoun, evidence reachability; verified; read",web_search
+10.48550/arxiv.2608.21766,https://doi.org/10.48550/arxiv.2608.21766,no,excluded,Other evaluation-awareness preprints,scite_mcp
+10.48550/arxiv.2608.22512,https://doi.org/10.48550/arxiv.2608.22512,yes,cited,HANSARD graded attribution; verified; preprint,scite_mcp
+10.48550/arxiv.2608.28542,https://doi.org/10.48550/arxiv.2608.28542,yes,cited,"Evidence bundles for agent disputes; preprint, abstract only",scite_mcp
+10.48550/arxiv.2609.00076,https://doi.org/10.48550/arxiv.2609.00076,no,excluded,"Mui et al., AI Morbidity and Mortality",scite_mcp
+10.48550/arxiv.2609.01611,https://doi.org/10.48550/arxiv.2609.01611,no,excluded,Other evaluation-awareness preprints,scite_mcp
+10.48550/arxiv.2609.02302,https://doi.org/10.48550/arxiv.2609.02302,no,cited,check_claim stating passage,scite_mcp
+10.48550/arxiv.2609.11030,https://doi.org/10.48550/arxiv.2609.11030,yes,cited,"Kumar et al., Agent Incident Registry",scite_mcp
+10.48550/arxiv.2609.24515,https://doi.org/10.48550/arxiv.2609.24515,yes,cited,Agent security incident reporting,scite_mcp
+10.51593/20230046,https://doi.org/10.51593/20230046,no,cited,CSET hybrid reporting; verified; abstract only,scite_mcp
+10.51593/20240023,https://doi.org/10.51593/20240023,yes,cited,CSET mandatory reporting work,user_supplied
+10.5281/zenodo.19080263,https://doi.org/10.5281/zenodo.19080263,no,excluded,"Unreviewed Zenodo deposits, content not assessed",scite_mcp
+10.5281/zenodo.19080264,https://doi.org/10.5281/zenodo.19080264,no,excluded,"Unreviewed Zenodo deposits, content not assessed",scite_mcp
+10.5281/zenodo.21495425,https://doi.org/10.5281/zenodo.21495425,yes,cited,"Linked from register page; scite verified (snapshot dated Jul 22, 2026, so it predates lat",web_search
+10.5281/zenodo.23138367,https://doi.org/10.5281/zenodo.23138367,no,excluded,"Unreviewed Zenodo deposits, content not assessed",scite_mcp
+10.5281/zenodo.23498338,https://doi.org/10.5281/zenodo.23498338,no,excluded,"Title on point but no abstract or text available; Zenodo self-deposit, unknown review",scite_mcp
+10.64898/2026.02.19.26346467,https://doi.org/10.64898/2026.02.19.26346467,no,excluded,Preprint version of the above; cite the journal version,scite_mcp
