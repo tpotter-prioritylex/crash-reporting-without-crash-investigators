@@ -74,10 +74,6 @@ Federal proposals are moving in the same direction but do not yet fill the gap. 
 - UNVERIFIED: could not be confirmed; kept only where it matters, with the reason.
 - ESTIMATE: an inference or calculation with its basis stated.
 
-## How this was made
-
-The research was produced with AI assistance and checked by AI tools: parallel research by Claude agents, statute and case reading through a legal research service, DOI verification and claim checks through scite, and a separate verification pass that rechecked about 100 claims and quotes against their sources. The verification pass was run by a second instance of the same model family, not by independent human reviewers. The author directed the work and is responsible for the result. See [METHODS.md](METHODS.md) for the process, what could not be checked, and known limits.
-
 ## How to cite
 
 Potter, T. (2026). *Crash reporting without crash investigators: Evidence for an independent AI agent incident investigation body* (Version 1.0) [Data set and research findings]. GitHub. https://github.com/tpotter-prioritylex/crash-reporting-without-crash-investigators
